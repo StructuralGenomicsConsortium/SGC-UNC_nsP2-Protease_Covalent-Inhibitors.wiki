@@ -3,4 +3,24 @@ Chikungunya (CHIKV) is an enveloped, positive single-stranded-RNA virus with pan
 Figure 1. Hit discovery, method development, and ongoing H2L progression of CHIKV nsp2 protease covalent hit
 ![image](https://github.com/StructuralGenomicsConsortium/SGC-UNC_nsP2-Protease_Covalent-Inhibitors/assets/162926266/39f019a0-31a1-433d-8387-76d0cf37e708)
 
+Physchem Properties & Snapshot PK:
+
+![image](https://github.com/StructuralGenomicsConsortium/SGC-UNC_nsP2-Protease_Covalent-Inhibitors/assets/162926266/a3bc5b3b-2897-49e6-adcf-fc4026038bbe)
+
+Oral PK of RA-0002034:
+
+![image](https://github.com/StructuralGenomicsConsortium/SGC-UNC_nsP2-Protease_Covalent-Inhibitors/assets/162926266/958bb5e6-31b0-4050-a1a0-acd760da539a)
+
+Based on the oral PK, the in vivo proof-of-concept study has been designed and is currently in progress.
+
+Metabolic ID studies show that there are two major routes of metabolism: a) P450 oxidation of the aryl group in the liver, and b) GSH conjugation of the vinyl sulfone in the plasma.
+
+![image](https://github.com/StructuralGenomicsConsortium/SGC-UNC_nsP2-Protease_Covalent-Inhibitors/assets/162926266/b33935f2-c055-4c55-a0bb-2e0788e32f74)
+
+Structure-Activity Relationship (SAR):
+
+![image](https://github.com/StructuralGenomicsConsortium/SGC-UNC_nsP2-Protease_Covalent-Inhibitors/assets/162926266/ece37f32-a533-4e54-99e5-308999e75305)
+
+
+
 
